@@ -30,6 +30,7 @@
 * [Earn](app/earn.md)
 * [Borrow](app/borrow.md)
 * [Bridge](app/bridge.md)
+* [Liquidity](app/liquidity.md)
 * [Analytics](app/analytics.md)
 * [Supported Assets](app/supported-assets.md)
 
@@ -38,6 +39,8 @@
 * [Curve Pools](liquidity/curve-pools.md)
 * [Morpho](liquidity/morpho.md)
 * [SushiSwap](liquidity/sushi.md)
+* [Uniswap](liquidity/uniswap.md)
+* [BrownFi](liquidity/brownfi.md)
 
 ## Governance
 
