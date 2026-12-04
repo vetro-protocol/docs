@@ -8,7 +8,7 @@ description: How VUSD is minted, held, and redeemed.
 
 ```
 Step 1: Swap any approved stablecoin (USDC, USDT, frxUSD) → Gateway
-Step 2: Gateway mints VUSD at a targeted 1:1 rate minus a nominal minting fee
+Step 2: Gateway mints VUSD at a targeted 1:1 rate (the mint fee is currently 0)
 Step 3: Treasury allocates collateral → Redemption Buffer (20% ~estimate) + Yield Strategies (80%)
 ```
 
@@ -39,3 +39,7 @@ Whitelisted addresses bypass the security delay and execute instant, single-tran
 |-------------|------------------|---------|
 | Redemption Buffer | 20% | Instant redemptions, peg arbitrage support |
 | Yield Strategies | 80% | Revenue generation via lending protocols |
+
+## Fees
+
+Minting has no fee. Redeeming has a fee. See [Fees](fees.md) for the current numbers.
