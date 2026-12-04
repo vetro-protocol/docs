@@ -32,6 +32,7 @@
 * [Bridge](app/bridge.md)
 * [Liquidity](app/liquidity.md)
 * [Analytics](app/analytics.md)
+* [Accounting](app/accounting.md)
 * [Supported Assets](app/supported-assets.md)
 
 ## Liquidity & Integrations
