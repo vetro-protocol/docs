@@ -16,7 +16,7 @@ VUSD is a protocol-generated dollar-referenced settlement asset, targeting a 1:1
 
 ## Minting VUSD
 
-Users deposit approved stablecoins (USDC, USDT, frxUSD) through the Gateway contract and receive VUSD at a 1:1 rate minus a nominal minting fee. There is no lockup on the base asset.
+Users deposit approved stablecoins (USDC, USDT, frxUSD) through the Gateway contract and receive VUSD at a 1:1 rate with no mint fee. See [Fees](../mechanics/fees.md) for the current fee schedule. There is no lockup on the base asset.
 
 ## Holding VUSD
 
