@@ -78,3 +78,7 @@ This card lists the active yield strategies of the Treasury. Strategies are posi
 The **reserve buffer** is the part of the reserves that is not in a strategy. It has a 0% APY. It is the liquid part of the Treasury.
 
 If the APY of a strategy is not available, the page shows "-" for that strategy. If that strategy has a balance, the totals that depend on it also show "-".
+
+## Data Source
+
+The cards on this tab read from the public [Vetro API](../developers/api.md). The revenue cards use the `/analytics/net-revenue` endpoint. The Yield allocation card uses the `/analytics/yield` endpoint.

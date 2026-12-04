@@ -61,3 +61,7 @@ Click a reward rate in the table to open the page of that reward.
 Reward rates and APRs change over time. The numbers in the table are current estimates, not promised returns.
 
 The pools run on third party protocols. Providing liquidity has risks, including impermanent loss and smart contract risk on the DEX. Review each pool on its DEX before you deposit.
+
+## Data Source
+
+The pools table reads from the `/liquidity/pools` endpoint of the public [Vetro API](../developers/api.md).

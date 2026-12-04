@@ -52,6 +52,7 @@
 
 * [Smart Contracts](developers/smart-contracts.md)
 * [Deployed Addresses](developers/deployed-addresses.md)
+* [Vetro API](developers/api.md)
 
 ## Security
 

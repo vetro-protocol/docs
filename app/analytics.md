@@ -62,3 +62,7 @@ Reserve data in Analytics is sourced directly from on-chain state. For independe
 | vetBTC Treasury | [0xd25a7b0b817fD816d0995eC67fb70e75EE65Bd7F](https://etherscan.io/address/0xd25a7b0b817fD816d0995eC67fb70e75EE65Bd7F) |
 | vetBTC | [0xf196C68233464A16CFDa319a47c21f4cECa62001](https://etherscan.io/address/0xf196C68233464A16CFDa319a47c21f4cECa62001) |
 | svetBTC | [0x0cB9D84d4bcEc8d3D5B2d99a6F07f4605325987e](https://etherscan.io/address/0x0cB9D84d4bcEc8d3D5B2d99a6F07f4605325987e) |
+
+## Data Source
+
+The cards on this tab read from the public [Vetro API](../developers/api.md). You can read the same numbers with a script or an AI agent.
