@@ -18,6 +18,7 @@
 ## Mechanics
 
 * [Minting & Redemption](mechanics/minting-redemption.md)
+* [Fees](mechanics/fees.md)
 * [Yield Engine](mechanics/yield-engine.md)
 * [AMO](mechanics/amo.md)
 * [CDP Borrowing](mechanics/cdp-borrowing.md)
