@@ -56,10 +56,10 @@ Reserve data in Analytics is sourced directly from on-chain state. For independe
 
 | Contract | Address |
 |----------|---------|
-| VUSD Treasury | [0xC8317A10385BE07901A4c9ee3d06E1D83AE378c9](https://etherscan.io/address/0xC8317A10385BE07901A4c9ee3d06E1D83AE378c9) |
+| VUSD Treasury | [0x32e947FE3A8e978FBE1CEEab8d51bC7a9c881b3e](https://etherscan.io/address/0x32e947FE3A8e978FBE1CEEab8d51bC7a9c881b3e) |
 | VUSD | [0xCa83DDE9c22254f58e771bE5E157773212AcBAc3](https://etherscan.io/address/0xCa83DDE9c22254f58e771bE5E157773212AcBAc3) |
 | sVUSD | [0x476310E34D2810f7d79C43A74E4D79405bd7a925](https://etherscan.io/address/0x476310E34D2810f7d79C43A74E4D79405bd7a925) |
-| vetBTC Treasury | [0xd25a7b0b817fD816d0995eC67fb70e75EE65Bd7F](https://etherscan.io/address/0xd25a7b0b817fD816d0995eC67fb70e75EE65Bd7F) |
+| vetBTC Treasury | [0x90022E45A1E5106D2be132456ea5712490cdB3CF](https://etherscan.io/address/0x90022E45A1E5106D2be132456ea5712490cdB3CF) |
 | vetBTC | [0xf196C68233464A16CFDa319a47c21f4cECa62001](https://etherscan.io/address/0xf196C68233464A16CFDa319a47c21f4cECa62001) |
 | svetBTC | [0x0cB9D84d4bcEc8d3D5B2d99a6F07f4605325987e](https://etherscan.io/address/0x0cB9D84d4bcEc8d3D5B2d99a6F07f4605325987e) |
 
